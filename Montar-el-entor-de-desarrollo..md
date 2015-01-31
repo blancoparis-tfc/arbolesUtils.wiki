@@ -1,0 +1,4 @@
+# Instalar la version de eclipse
+
+Simplemente lo montamos, en un directorio en el que vamos a trabajar.
+
