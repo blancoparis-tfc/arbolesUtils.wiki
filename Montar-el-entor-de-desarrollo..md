@@ -7,8 +7,12 @@ Simplemente lo montamos, en un directorio en el que vamos a trabajar.
 
 ## Instalar el gradle
 
-### Descargamos gradle
+### 1º Descargamos gradle
 Descargamos la version de gradle de la siguiente pagina:
 `https://gradle.org/downloads`
+### 2º Configuramos la variable de entorno
+
+Se tiene que configurar la variable de entorno **GRADLE_HOME**, donde ponemos la ruta donde se encuentra instalado gradle.
+
 
 
