@@ -2,3 +2,6 @@
 
 Simplemente lo montamos, en un directorio en el que vamos a trabajar.
 
+**Ruta**:
+`D:\tfc\entornoDeTrabajo`
+
