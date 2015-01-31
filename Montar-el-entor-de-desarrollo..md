@@ -3,5 +3,8 @@
 Simplemente lo montamos, en un directorio en el que vamos a trabajar.
 
 **Ruta**:
-`D:\tfc\entornoDeTrabajo`
+`D:\tfc\entornoDeTrabajo\eclipse`
+
+## Instalar el gradle
+
 
