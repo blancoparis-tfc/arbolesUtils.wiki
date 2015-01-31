@@ -16,4 +16,7 @@ Se tiene que configurar la variable de entorno **GRADLE_HOME**, donde ponemos la
 
 GRADLE_HOME`D:\tfc\entornoDeTrabajo\gradle-2.2.1`
 
+Le añadimos al path, la ruta donde se encuentra gradle.
+
+PATH `GRADLE_HOME/bin`
 
