@@ -20,3 +20,7 @@ Le añadimos al path, la ruta donde se encuentra gradle.
 
 PATH `GRADLE_HOME/bin`
 
+### Validamos que funciona correctamente gradle
+
+Simplemente ejecutamos el siguiente comando.
+`gradle -v`
