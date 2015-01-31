@@ -9,5 +9,6 @@ Simplemente lo montamos, en un directorio en el que vamos a trabajar.
 
 ### Descargamos gradle
 Descargamos la version de gradle de la siguiente pagina:
+`https://gradle.org/downloads`
 
 
