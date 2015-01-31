@@ -14,5 +14,6 @@ Descargamos la version de gradle de la siguiente pagina:
 
 Se tiene que configurar la variable de entorno **GRADLE_HOME**, donde ponemos la ruta donde se encuentra instalado gradle.
 
+GRADLE_HOME`D:\tfc\entornoDeTrabajo\gradle-2.2.1`
 
 
