@@ -5,6 +5,8 @@ Simplemente lo montamos, en un directorio en el que vamos a trabajar.
 **Ruta**:
 `D:\tfc\entornoDeTrabajo\eclipse`
 
+***
+
 ## Instalar el gradle
 
 ### 1º Descargamos gradle
@@ -20,7 +22,9 @@ Le añadimos al path, la ruta donde se encuentra gradle.
 
 PATH `GRADLE_HOME/bin`
 
-### Validamos que funciona correctamente gradle
+### 3º Validamos que funciona correctamente gradle
 
 Simplemente ejecutamos el siguiente comando.
 `gradle -v`
+
+***
