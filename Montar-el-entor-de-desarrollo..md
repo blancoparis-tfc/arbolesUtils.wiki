@@ -28,3 +28,4 @@ Simplemente ejecutamos el siguiente comando.
 `gradle -v`
 
 ***
+Ahora vamos a configurar el eclipse con gradle
